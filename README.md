@@ -18,6 +18,8 @@ Interested in [contributing?](docs/CONTRIBUTING.md)
 
 Want to learn how to [use it in a project?](docs/USAGE.md)
 
+Want to [connect Canopy components to Figma?](docs/CODE_CONNECT.md)
+
 Have an [issue you would like to raise?](../../issues)
 
 Want to [request a modification or a new feature?](../../discussions)

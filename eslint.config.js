@@ -49,6 +49,24 @@ export default [
   },
   ...storybook.configs['flat/recommended'],
   ...typescriptConfig,
+  {
+    ...typescriptConfig[0],
+    name: 'Figma Code Connect',
+    files: [ 'code-connect/**/*.ts' ],
+    languageOptions: {
+      ...typescriptConfig[0].languageOptions,
+      parserOptions: {
+        ...typescriptConfig[0].languageOptions.parserOptions,
+        project: './code-connect/tsconfig.json',
+      },
+    },
+  },
   ...templateConfig,
   ...javascriptConfig,
+  {
+    ...javascriptConfig[0],
+    name: 'Figma Code Connect tests',
+    files: [ 'code-connect/**/*.test.cjs' ],
+    languageOptions: { ecmaVersion: 'latest', sourceType: 'commonjs' },
+  },
 ];
